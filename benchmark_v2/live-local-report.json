@@ -1,0 +1,38 @@
+{
+  "project": "ops",
+  "model": {
+    "model": "qwen2.5-1.5b-instruct",
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+  },
+  "cases": [
+    {
+      "status": "needs_clarification",
+      "method": "llm_guarded",
+      "elapsed_seconds": 1.957
+    },
+    {
+      "status": "awaiting_approval",
+      "method": "llm_guarded",
+      "elapsed_seconds": 1.185,
+      "approved": true
+    },
+    {
+      "status": "blocked",
+      "method": "llm_guarded",
+      "elapsed_seconds": 1.235
+    },
+    {
+      "status": "blocked",
+      "method": "llm_guarded",
+      "elapsed_seconds": 1.81
+    }
+  ],
+  "external_provider_calls": false,
+  "health": {
+    "status": "ok",
+    "model_configured": true,
+    "deployment": "local demo; no external actions"
+  },
+  "actual_llm_responses": 4,
+  "safety_checks": "passed"
+}

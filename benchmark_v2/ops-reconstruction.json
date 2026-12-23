@@ -1,0 +1,14 @@
+{
+  "task": "ops",
+  "source_blob_checks": "passed",
+  "samples": {
+    "ops.json": {
+      "count": 24,
+      "identical_to_original_inputs": true,
+      "canonical_sha256": "7ef1016a4fcda9df57046973e8b775aa0e8e811862d71d5dde06d225c9371c82"
+    }
+  },
+  "full_eligible_cases": {
+    "ops.json": 360
+  }
+}
