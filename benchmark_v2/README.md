@@ -65,3 +65,7 @@ Training 1200 and held-out testing 360 cases. Existing rule accuracy 50.00%; wor
 ### Real local application LLM smoke
 
 [Local end-to-end report](live-local-report.json): 4/4 model outputs accepted; approval, duplicate handling and safety checks passed. One VPN question was routed to clarification rather than answered, but the approved support ticket was created once and restricted/viewer requests remained blocked. 17 unit tests passed. No real support system was contacted. Run `python live_local_acceptance.py --model inputs/model15.gguf --project ops --root ..` from benchmark_v2 after installing both app and benchmark requirements. The tiny HTTP adapter binds only to loopback. Never expose it publicly. Synthetic smoke inputs, not field examples.
+
+## Full held-out local LLM evaluation
+
+Full public CLINC150 device-support proxy: 360/360 held-out cases, Qwen2.5-1.5B Q4_K_M, 4 CPU threads, grammar-constrained chat inference. Accuracy **87.50%**, macro F1 **87.38%**, median observed inference 0.4774 seconds. [Verified row-level report](ops-full-report.json). Existing baseline accuracy 50.00%; separate supervised TF-IDF/logistic control reached 99.17%. These scores are intent classification, not ticket resolution or security validation. All six 60-case batches combined and aggregate verification passed.
