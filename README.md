@@ -70,3 +70,7 @@ python local_smoke.py
 The demo uses user-selected simulated roles, not authenticated real user identities. Run on loopback only, never expose as a shared production service. Rule-based policy checks are incomplete (e.g., some credential phrasing and synonyms are missed). The actual executable tool surface is limited to local support tickets; no destructive, credential, network or real service mutations exist. For a real deployment, add authenticated server-side roles, approval actor identity and expiry, per-tool authorization, tenant isolation, rigorous adversarial eval, comprehensive logging, rate limits, model budget controls and a service-desk integration. An optional single planner LLM is not equivalent to four independent LLM agents; the other stages are deterministic bounded components.
 
 This benchmark is an authored synthetic baseline, not independent validation, customer data, or evidence of a real model's quality. UI HTML/JS assets and API workflow were tested; full browser rendering was not verified in the development environment.
+
+## Reproducible local LLM pilot
+
+[Benchmark v2 — public data, model hash, runnable code, and actual results](benchmark_v2/README.md). 24 inference cases: LLM 58.33% accuracy vs 50.00% existing baseline. Experimental evidence only; existing benchmark results and application behavior are unchanged.
